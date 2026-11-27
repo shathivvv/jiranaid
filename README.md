@@ -1,9 +1,9 @@
 # JiranAid - Hyper-Local Neighborhood Tool & Appliance Sharing Platform
 
-> **My contribution** (group project): I built the **booking API** (Express routes and controller:
-> [`bookingController.js`](backend/src/controllers/bookingController.js), [`bookingRoute.js`](backend/src/routes/bookingRoute.js))
-> and connected booking and reviews to the React frontend: the borrowing page, lender dashboard,
-> borrow-request view and item reviews.
+> **My contribution** (group project of five; my PRs: [#4](https://github.com/hazmiharis110-hub/jiranaid/pull/4), [#11](https://github.com/hazmiharis110-hub/jiranaid/pull/11)):
+> - Designed the first backend and its database schema, including the bookings and reviews tables. The team later standardised on a different Express backend.
+> - In the booking API ([`bookingController.js`](backend/src/controllers/bookingController.js), [`bookingRoute.js`](backend/src/routes/bookingRoute.js)), wrote the booking list query (joining items, owners and borrowers) and the handover and return endpoints.
+> - Connected booking and reviews to the React frontend, and moved those pages from the mock server to the real API: the borrowing page, lender dashboard, borrow-request view and item reviews.
 
 JiranAid is a full-stack hyper-local neighborhood tool and appliance sharing platform designed to help residents share expensive, infrequently used equipment (like pressure washers, lawnmowers, and power drills), save money, reduce waste, and build stronger community trust within local residential zones.
 
